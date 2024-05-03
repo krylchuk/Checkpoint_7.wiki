@@ -116,10 +116,7 @@ En JavaScript, existen varios tipos de datos que se pueden utilizar para almacen
 
 En JavaScript, los números son un tipo de datos primitivo que se utiliza para representar valores numéricos. Estos valores pueden ser enteros o decimales, positivos o negativos. Por ejemplo:
 
-```javascript
-let numeroEntero = 10;
-let numeroDecimal = 3.14;
-```
+![Numeros](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image1.png)
 
 ### Sintaxis y buenas prácticas
 
@@ -130,22 +127,7 @@ let numeroDecimal = 3.14;
 
 ### Ejemplos de operaciones con números en JavaScript
 
-```javascript
-let numero1 = 10;
-let numero2 = 5;
-
-// Suma
-let suma = numero1 + numero2; // resultado: 15
-
-// Resta
-let resta = numero1 - numero2; // resultado: 5
-
-// Multiplicación
-let multiplicacion = numero1 * numero2; // resultado: 50
-
-// División
-let division = numero1 / numero2; // resultado: 2
-```
+![Ejemplos de operaciones con números en JavaScript](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image2.png)
 
 Los números en JavaScript son una parte fundamental del lenguaje que se utilizan para realizar cálculos matemáticos y representar valores numéricos en aplicaciones web. Es importante comprender cómo trabajar con este tipo de datos y tener en cuenta las buenas prácticas al manipularlos.
 
@@ -153,11 +135,7 @@ Los números en JavaScript son una parte fundamental del lenguaje que se utiliza
 
 Las cadenas de texto en JavaScript son un tipo de dato que representa una secuencia de caracteres Unicode. Se pueden crear utilizando comillas simples (''), dobles ("") o el uso de templates strings (``). 
 
-```javascript
-let nombre = 'Juan';
-let apellido = "Pérez";
-let mensaje = `Hola, ${nombre} ${apellido}!`;
-```
+![Cadenas del texto](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image3.png)
 
 Las cadenas de texto en JavaScript son inmutables, lo que significa que una vez que se crea una cadena, no se puede modificar directamente. Sin embargo, se pueden manipular utilizando métodos de cadenas como `charAt()`, `toUpperCase()`, `substring()`, entre otros.
 
@@ -165,11 +143,7 @@ Es importante tener en cuenta que JavaScript es un lenguaje de programación dé
 
 ### Sintaxis
 
-- Para declarar una cadena de texto se utiliza la palabra clave `let`, `var` o `const` seguido del nombre de la variable, el signo de igual (=) y el valor de la cadena entre comillas.
-
-```javascript
-let mensaje = "Hola Mundo!";
-```
+![La palabra clave `let`](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image4.png)
 
 ### Buenas prácticas
 
@@ -189,22 +163,11 @@ Los tipos de datos booleanos en JavaScript representan un valor de verdad, es de
 
 ### Sintaxis
 
-La sintaxis para declarar un valor booleano en JavaScript es la siguiente:
-```javascript
-let verdadero = true;
-let falso = false;
-```
+![La sintaxis para declarar un valor booleano](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image5.png)
 
 Los valores booleanos suelen utilizarse en estructuras de control como condicionales (if, else if, else) y bucles while o for. Por ejemplo:
-```javascript
-let esMayorDeEdad = true;
 
-if (esMayorDeEdad) {
-   console.log("La persona es mayor de edad");
-} else {
-   console.log("La persona es menor de edad");
-}
-```
+![La sintaxis](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image6.png)
 
 Es importante tener en cuenta que en JavaScript, aparte de true y false, existen otros valores que son considerados "falsy" (falsos) como 0, NaN, undefined, null, "", etc. Esto puede llevar a errores si no se tiene cuidado al evaluar condiciones.
 
@@ -225,25 +188,15 @@ Los objetos en JavaScript son una de las estructuras de datos más importantes y
 
 Para declarar un objeto en JavaScript, se utiliza la siguiente sintaxis:
 
-```javascript
-let miObjeto = {
-  propiedad1: valor1,
-  propiedad2: valor2,
-  propiedad3: valor3
-};
-```
+![Declaracion de un objeto](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image7.png)
 
 Las propiedades de un objeto pueden ser de cualquier tipo de dato en JavaScript, incluyendo strings, números, booleanos, arrays, funciones e incluso otros objetos. Para acceder a una propiedad de un objeto, se puede utilizar la siguiente sintaxis:
 
-```javascript
-miObjeto.propiedad1;
-```
+![Acceder a una propiedad de un objeto](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image8.png)
 
 También es posible agregar nuevas propiedades a un objeto en cualquier momento:
 
-```javascript
-miObjeto.nuevaPropiedad = valor4;
-```
+![Agregacion nuevas propiedades a un objeto](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image9.png)
 
 Los objetos en JavaScript son muy útiles para organizar y manipular datos de una manera clara y estructurada. Se utilizan frecuentemente en el desarrollo web para representar elementos de la interfaz de usuario, datos de formularios, respuestas de servidores, entre otros.
 
@@ -251,9 +204,8 @@ Los objetos en JavaScript son muy útiles para organizar y manipular datos de un
 
 Una buena práctica al trabajar con objetos en JavaScript es utilizar la notación de punto para acceder a las propiedades, ya que es más legible y fácil de entender. También se pueden utilizar corchetes para acceder a las propiedades de un objeto dinámicamente:
 
-```javascript
-miObjeto['propiedad1'];
-```
+![sintaxis](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image10.png)
+
 
 En resumen, los objetos en JavaScript son una parte fundamental de la programación en este lenguaje y proporcionan una forma efectiva de organizar y manipular datos de manera estructurada. Su versatilidad los convierte en una herramienta poderosa para desarrolladores web y de aplicaciones.
 
@@ -261,17 +213,11 @@ En resumen, los objetos en JavaScript son una parte fundamental de la programaci
 
 Los arreglos en JavaScript son una colección ordenada de elementos que se almacenan en una sola variable. Cada elemento en un arreglo está identificado por un índice, que comienza en 0 y se incrementa en 1 por cada elemento nuevo.
 
-### Sintaxis
-```javascript
-let miArreglo = [elemento1, elemento2, elemento3];
-```
+![Arreglos](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image11.png)
 
 ### Ejemplo
-```javascript
-let frutas = ["manzana", "banana", "naranja"];
-console.log(frutas[0]); // salida: manzana
-console.log(frutas.length); // salida: 3
-```
+
+![Arreglos](https://github.com/krylchuk/Checkpoint_7_images/blob/main/image12.png)
 
 ### _Buenas prácticas_
 - Evita arreglos muy largos para no impactar en el rendimiento de la aplicación.
@@ -465,3 +411,103 @@ En resumen, el operador ternario en JavaScript es una herramienta poderosa para 
 
 # ¿Cuál es la diferencia entre una declaración de función y una expresión de función?
 
+## _Declaración de función_
+
+Una declaración de función en JavaScript es una forma de definir una función antes de ser invocada. La sintaxis de una declaración de función es la siguiente:
+
+```javascript
+function nombreDeLaFuncion(parametro1, parametro2) {
+  // cuerpo de la función
+  return resultado;
+}
+```
+
+En este ejemplo, `nombreDeLaFuncion` es el nombre de la función, `parametro1` y `parametro2` son los parámetros que la función espera recibir, y `resultado` es el valor que la función retorna.
+
+Las funciones en JavaScript se utilizan para encapsular bloques de código que realizan una tarea específica y pueden ser reutilizadas en diferentes partes de un programa. También permiten modularizar el código y mejorar la legibilidad.
+
+Algunas buenas prácticas al declarar funciones en JavaScript incluyen dar nombres descriptivos a las funciones, usar comentarios para documentar el propósito de la función, y mantener las funciones cortas y centradas en una tarea específica.
+
+Aquí hay un ejemplo de una declaración de función en JavaScript que suma dos números:
+
+```javascript
+function sumarNumeros(num1, num2) {
+  return num1 + num2;
+}
+```
+
+Para invocar la función `sumarNumeros`, se puede hacer de la siguiente manera:
+
+```javascript
+var resultado = sumarNumeros(3, 5);
+console.log(resultado); // Output: 8
+```
+
+Las declaraciones de funciones en JavaScript son una forma de definir bloques de código reutilizables que realizan tareas específicas. Son fundamentales en el desarrollo de aplicaciones web y permiten organizar y estructurar el código de manera eficiente.
+
+## _Expresión de función_
+
+Una declaración de función en JavaScript se utiliza para definir una función que puede luego ser invocada en cualquier parte del código. Para declarar una función en JavaScript, se utiliza la palabra clave `function`, seguida por el nombre de la función y los parámetros que puede recibir, si los tiene, y luego el bloque de código que define las acciones que realiza la función.
+
+La sintaxis de una declaración de función en JavaScript es la siguiente:
+
+```javascript
+function nombreDeLaFuncion(parametro1, parametro2) {
+  // Bloque de código
+}
+```
+
+Por ejemplo, si queremos declarar una función que sume dos números, la declaración sería la siguiente:
+
+```javascript
+function sumar(num1, num2) {
+  return num1 + num2;
+}
+```
+
+Para utilizar la función declarada, simplemente se invoca por su nombre y se le pasan los argumentos necesarios:
+
+```javascript
+let resultado = sumar(2, 3);
+console.log(resultado); // Imprime 5
+```
+
+Es importante tener en cuenta algunas buenas prácticas al declarar funciones en JavaScript, como dar nombres descriptivos a las funciones, seguir el principio de responsabilidad única (una función debe hacer una sola cosa), y utilizar comentarios para documentar el propósito y uso de la función.
+
+Las funciones en JavaScript se utilizan para modularizar el código, reutilizar piezas de lógica que se repiten en diferentes partes de la aplicación, y mejorar la legibilidad y mantenibilidad del código. Además, las funciones permiten encapsular comportamientos y datos, lo que contribuye a una mejor organización del código.
+
+En resumen, la declaración de funciones en JavaScript es una parte fundamental de la programación en este lenguaje, y su correcto uso puede hacer que el código sea más claro, eficiente y fácil de mantener.
+
+## _Diferencias_
+* Una declaración de función se declara con la palabra clave function, mientras que una expresión de función se asigna a una variable.
+* El nombre de la función en una declaración de función es hoisted, mientras que en una expresión de función no lo es.
+* Las expresiones de función son útiles cuando queremos asignar una función a una variable o como callback en eventos.
+* En resumen, la diferencia principal entre una declaración de función y una expresión de función radica en cómo se define y utiliza la función en el código. Cada enfoque tiene sus propias ventajas y usos específicos en programación JavaScript.
+
+# ¿Qué es la palabra clave "this" en JS?
+
+La palabra clave "this" en JavaScript hace referencia al objeto que está siendo ejecutado en ese momento. En otras palabras, "this" representa el contexto en el que se está ejecutando el código en ese momento.
+
+## _Sintaxis_
+La palabra clave "this" se escribe simplemente como "this" en JavaScript.
+
+## _Ejemplos_
+```javascript
+const persona = {
+  nombre: 'Juan',
+  saludar: function() {
+    console.log(`¡Hola, mi nombre es ${this.nombre}!`);
+  }
+}
+
+persona.saludar(); // Salida: ¡Hola, mi nombre es Juan!
+```
+
+## _Buenas prácticas_
+- Es recomendable utilizar la palabra clave "this" en métodos de objetos para referenciar a las propiedades del objeto en el que se está trabajando.
+- Evitar usar "this" en arrow functions, ya que estas no crean su propio contexto y "this" se referirá al contexto superior, lo cual podría generar errores.
+
+## _Por qué se utiliza_
+La palabra clave "this" se utiliza para acceder a las propiedades de un objeto desde dentro de ese mismo objeto, permitiendo una referencia directa a sus valores. Esto hace que el código sea más legible y fácil de mantener, al evitar repeticiones innecesarias de nombres de variables o propiedades.
+
+En resumen, "this" en JavaScript es una palabra clave fundamental que permite acceder y manipular las propiedades de un objeto desde dentro del mismo, facilitando la escritura de código orientado a objetos y mejorando la legibilidad de nuestro código.
