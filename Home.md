@@ -231,6 +231,12 @@ En resumen, los arreglos en JavaScript son una herramienta fundamental para cont
 
 # ¿Cuáles son las tres funciones de String en JS?
 
+El objeto String se utiliza para representar y manipular una secuencia de caracteres.
+
+_## Descripción_
+
+Las cadenas son útiles para almacenar datos que se pueden representar en forma de texto. Algunas de las operaciones más utilizadas en cadenas son verificar su length, para construirlas y concatenarlas usando operadores de cadena + y +=, verificando la existencia o ubicación de subcadenas con _indexOf()_ o extraer subcadenas con el método _substring()_.
+
 Las tres funciones principales de String en JavaScript son:  length,  charAt(),  concat().
 
 ## _length_
