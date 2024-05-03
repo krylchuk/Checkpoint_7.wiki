@@ -231,11 +231,79 @@ En resumen, los arreglos en JavaScript son una herramienta fundamental para cont
 
 # ¿Cuáles son las tres funciones de String en JS?
 
+Un string es un tipo de Variables que permiten representar una cadena de caracteres. A diferencia de otros lenguajes, en Javascript no existe una representación de un solo caracter.
+
+## _Varias formas de crear strings_
+En Javascript existen varias formas de crear strings. La primera, y la que suelo utilizar yo es usando las dobles comillas, veamos un ejemplo:
+
+```javascript
+const user = "Jhon Doe";
+console.log(user)
+```
+
+Si ejecutas este código verás que lo que sale en la consola literalmente es Jhon Doe, el valor del string.
+
+Mucho ojo porque no es lo mismo crear una variable string con un número que una variable de tipo número, es decir, estas dos variables no son iguales:
+
+```javascript
+const varString = 10;
+const varNum = "10";
+```
+
+La variable string tiene operaciones de string (combinar strings, mirar su longitud, etc) y la variable número tiene operaciones para números (sumar, restar, multiplicar, dividir, etc)
+
+Otra forma de crear strings en Javascript es usando comillas simples. Aquí es importante saber que da igual usar comillas simples o comillas sobles, el resultado es el mismo, es más cuestión de gustos que otra cosa.
+
+Como en Javascript se puede hacer lo mismo usando varias sintaxis, es bastante habitual en el proyecto usar algún tipo de linter o fixer en el proyecto que se encargue de asegurar de que todas las personas que toquen el proyecto lo hagan igual. En Javascript para hacer esto se suele usar Prettier 
+
+```javascript
+const user = 'Jhon Doe';
+console.log(user)
+```
+En realidad te he mentido, sí que hay una diferencia, y es que si quieres meter comillas dobles dentro de un string no lo puedes hacer usando comillas dobles, es decir, esto +NO* se puede hacer:
+```javascript
+const user = "Jhon "The great" Doe";
+console.log(user)
+```
+En cambio, esto sí que se puede hacer:
+```javascript
+const user = 'Jhon "The great" Doe';
+console.log(user)
+```
+La última forma es la más avanzada y se hace usando los Backticks es decir así:
+```javascript
+const user = `Jhon "The great" Doe`;
+console.log(user)
+```
+
+Esta forma también es igual que las anteriores, de no ser que quieras meter algún caracter especial te da igual usar una forma que la otra (eso sí, dentro de un proyecto intenta usar siempre la misma).
+
+Pero los strings con backticks tienen una propiedad especial, se pueden usar para intercalar variables dentro del string, por ejemplo:
+
+```javascript
+const name = "Jhon";
+const nickname = "The great";
+const surname = "Doe";
+const fullName = `${Jhon} "${nickname}" ${Doe}`;
+console.log(fullName);
+```
+
+Si lo ejecutas verás que el resultado es: Jhon "The great" Doe, igual que el ejemplo anterior, con la diferencia de que ahora tienes el nombre, apellidos y nickname separados en variables.
+
+Esto te va a resultar un poco raro de primeras, pero tiene su lógica. La idea es que dentro del string creado con backticks puedas meter otras variables, para hacer eso hay que usar la sintaxis de ${nombreVariable}. Gracias a eso puedo crear un string con el nombre completo usando otras variables y metiendo de por medio los espacios y las comillas.
+
+Otra cosa que mola de los strings creados con backticks es que pueden tener varias líenas, por ejemplo:
+
+```javascript
+const text = `Primera línea
+más líneas del string
+otra línea
+la última línea del string
+`;
+```
+Esto con la otra forma de crear strings no puedes hacerlo, de no ser que metas el salto de línea usando el caracter especial de \n.
+
 El objeto String se utiliza para representar y manipular una secuencia de caracteres.
-
-_## Descripción_
-
-Las cadenas son útiles para almacenar datos que se pueden representar en forma de texto. Algunas de las operaciones más utilizadas en cadenas son verificar su length, para construirlas y concatenarlas usando operadores de cadena + y +=, verificando la existencia o ubicación de subcadenas con _indexOf()_ o extraer subcadenas con el método _substring()_.
 
 Las tres funciones principales de String en JavaScript son:  length,  charAt(),  concat().
 
