@@ -234,14 +234,14 @@ En resumen, los arreglos en JavaScript son una herramienta fundamental para cont
 Un string es un tipo de Variables que permiten representar una cadena de caracteres. A diferencia de otros lenguajes, en Javascript no existe una representación de un solo caracter.
 
 ## _Varias formas de crear strings_
-En Javascript existen varias formas de crear strings. La primera, y la que suelo utilizar yo es usando las dobles comillas, veamos un ejemplo:
+En Javascript existen varias formas de crear strings. La primera es usando las dobles comillas, veamos un ejemplo:
 
 ```javascript
 const user = "Jhon Doe";
 console.log(user)
 ```
 
-Si ejecutas este código verás que lo que sale en la consola literalmente es Jhon Doe, el valor del string.
+Si ejecutamos este código veremos que lo que sale en la consola literalmente es Jhon Doe, el valor del string.
 
 Mucho ojo porque no es lo mismo crear una variable string con un número que una variable de tipo número, es decir, estas dos variables no son iguales:
 
@@ -260,7 +260,8 @@ Como en Javascript se puede hacer lo mismo usando varias sintaxis, es bastante h
 const user = 'Jhon Doe';
 console.log(user)
 ```
-En realidad te he mentido, sí que hay una diferencia, y es que si quieres meter comillas dobles dentro de un string no lo puedes hacer usando comillas dobles, es decir, esto +NO* se puede hacer:
+En realidad hay una diferencia, y es que si quieres meter comillas dobles dentro de un string no lo puedes hacer usando comillas dobles, es decir, esto +NO* se puede hacer:
+
 ```javascript
 const user = "Jhon "The great" Doe";
 console.log(user)
@@ -271,6 +272,7 @@ const user = 'Jhon "The great" Doe';
 console.log(user)
 ```
 La última forma es la más avanzada y se hace usando los Backticks es decir así:
+
 ```javascript
 const user = `Jhon "The great" Doe`;
 console.log(user)
@@ -288,9 +290,9 @@ const fullName = `${Jhon} "${nickname}" ${Doe}`;
 console.log(fullName);
 ```
 
-Si lo ejecutas verás que el resultado es: Jhon "The great" Doe, igual que el ejemplo anterior, con la diferencia de que ahora tienes el nombre, apellidos y nickname separados en variables.
+Si lo ejecutamos veremes que el resultado es: Jhon "The great" Doe, igual que el ejemplo anterior, con la diferencia de que ahora tenemos el nombre, apellidos y nickname separados en variables.
 
-Esto te va a resultar un poco raro de primeras, pero tiene su lógica. La idea es que dentro del string creado con backticks puedas meter otras variables, para hacer eso hay que usar la sintaxis de ${nombreVariable}. Gracias a eso puedo crear un string con el nombre completo usando otras variables y metiendo de por medio los espacios y las comillas.
+Esto nos va a resultar un poco raro de primeras, pero tiene su lógica. La idea es que dentro del string creado con backticks puedas meter otras variables, para hacer eso hay que usar la sintaxis de ${nombreVariable}. Gracias a eso puedo crear un string con el nombre completo usando otras variables y metiendo de por medio los espacios y las comillas.
 
 Otra cosa que mola de los strings creados con backticks es que pueden tener varias líenas, por ejemplo:
 
@@ -304,6 +306,39 @@ la última línea del string
 Esto con la otra forma de crear strings no puedes hacerlo, de no ser que metas el salto de línea usando el caracter especial de \n.
 
 El objeto String se utiliza para representar y manipular una secuencia de caracteres.
+
+## _Concatenación de Strings_
+
+Javascript nos da facilidades para trabajar con strings, una de ellas es la concatenación de los mismos, es decir, unión de varios strings. La concatenación se hace usando el más (+), como si fueran números.
+
+El ejemplo anterior de los backticks lo podemos cambiar para usar concatenación:
+
+```javascript
+const name = "Jhon";
+const nickname = "The great";
+const surname = "Doe";
+const fullName = name + ' ' + '"' + nickname + '"' + ' ' + surname;
+console.log(fullName);
+```
+Como vemos este ejemplo queda mucho más lioso que con backticks, ya que hay que ir concatenando los espacios a cada variable, además he tenido que usar comillas simples para poder poder las comillas dobles.
+
+Antes he dicho que lo mejor es no mezclar sintaxis. Yo lo que suelo hacer es usar comillas dobles siempre que puedo y cuando necesito combinación de variables variables strings, o concateno usando el más, si no es muy complejo, o uso backticks directamente.
+
+## _Longitud de los strings_
+
+Una cosa que podemos mirar de los strings es su longitud, es decir, el número de caracteres que tiene el string en cuestión, para ello se usa la notación del punto para acceder a sus propiedades, es este caso la longitud (length).
+
+Por ejemplo:
+
+```javascript
+const pokemon = "Charizard";
+const pokemonNameLength = pokemon.length;
+console.log(pokemon);
+console.log(pokemonNameLength);
+```
+El código anterior primero imprimirá Charizard y luego 9, ya que el string contiene 9 caracteres.
+
+Es interesante saber que el tipo de variable que devuelve la propiedad length es un número, por lo que podrás usar las propiedades de los Números en Javascript.
 
 Las tres funciones principales de String en JavaScript son:  length,  charAt(),  concat().
 
@@ -414,29 +449,198 @@ La función `concat()` es útil cuando necesitas combinar contenido textual o el
 
 # ¿Qué es un condicional?
 
-Un condicional en JavaScript es una estructura de control que permite ejecutar cierto código dependiendo de si una condición se cumple o no. 
+Un condicional en JavaScript es una estructura de control que permite ejecutar cierto código dependiendo de si una condición se cumple o no. Por ejemplo, imaginamos cómo podríamos hacer un programa que nos diga si un número es mayor o menor a diez. Si es mayor a 10 debería imprimir una cosa, pero si es menor debería imprimir otra.
 
-## _Sintaxis_
-
-La sintaxis básica de un condicional en JavaScript es la siguiente:
-
+A este concepto se le conoce como condicionales y su sintaxis es la siguiente:
 ```javascript
-if (condicion) {
-   // código a ejecutar si la condición es verdadera
-} else {
-   // código a ejecutar si la condición es falsa
+if (<condición>) {
+  // código que se ejecuta si se cumple la condición
 }
 ```
+La condición puede ser cualquier expresión que evalúa a verdadero _(true_) o falso (_false_). Crea un archivo llamado conditionals.js y agrega el siguiente contenido:
+```javascript
+if (true) {
+  console.log("Hola Mundo");
+}
+```
+Nota: Las líneas que terminan con un corchete (_{_ o _}_) no se les agrega punto y coma (;).
 
-## _Ejemplo_
+Ejecúta el archivo desde la consola, deberías ver lo siguiente:
 
 ```javascript
-let edad = 18;
+$ node conditionals.js
+Hola Mundo
+```
+No importa cuántas veces ejecutes este archivo, el resultado siempre será el mismo.
 
-if (edad >= 18) {
-   console.log("Eres mayor de edad");
+Ahora probemos con falso (_false_) en vez de verdadero (_true_):
+
+```javascript
+if (false) {
+  console.log("Hola Mundo");
+}
+```
+Ejecútalo. Esta vez nunca debería imprimir "Hola mundo", no importa cuantas veces lo ejecutes.
+
+En vez de utilizar _true _o _false _como condición, podemos utilizar una expresión que evalúe a _true _o _false_.
+
+```javascript
+if (1 == 1) {
+  console.log("Hola Mundo");
+}
+```
+El resultado al ejecutarlo debería ser:
+
+```javascript
+$ node conditionals.js
+Hola mundo
+```
+Prueba ahora con _1 == 2_, _1 < 6_ y _8 < 6_ en la condición y fíjate que tenga sentido.
+
+Ahora que ya sabes cómo funciona los condicionales (muchos los llamamos los ifs) crea un programa en un archivo llamado _number.js_ que imprima "El número es menor a 10" solo si el número que está almacenado en la variable _num _es menor a 10:
+
+```javascript
+var num = 8;
+
+if (num < 10) {
+  console.log("El número es menor a 10");
+}
+```
+Si lo ejecutas te debería aparecer lo siguiente:
+
+```javascript
+$ node number.js
+El número es menor a 10
+```
+Ahora vamos a modificar el programa para que, además de imprimir "El número es menor a 10" si el número es menor a 10, también imprima "El número es igual o mayor a 10" si el número es igual o mayor a 10. Podemos utilizar otro condicional debajo del que ya teníamos:
+
+```javascript
+var num = 8;
+
+if (num < 10) {
+  console.log("El número es menor a 10");
+}
+
+if (num >= 10) {
+  console.log("El número es igual o mayor a 10");
+}
+```
+Ejecutamos el programa e ingresamos un número menor a 10, después un número mayor a 10, y por último 10. Verificamos que el resultado sea el esperado.
+
+## _De lo contrario (else)_
+
+Lo único que necesitas para hacer condicionales es el _if_. Pero existen dos atajos que te van a permitir escribir código más corto.
+
+El primer atajo es el _else_, que significa "de lo contrario" en Inglés. El _else_ nos permite definir el código que se debe ejecutar si el _if _no se cumple, es decir si la condición evalúa a falso. La sintaxis es la siguiente:
+
+```javascript
+if (<condición>) {
+  // código que se ejecuta si se cumple la condición
 } else {
-   console.log("Eres menor de edad");
+  // código que se ejecuta si NO se cumple la condición
+}
+```
+Podemos modificar el programa anterior, que nos dice si el número almacenado en la variable _num _es menor a 10, o si es mayor o igual, con un _else_.
+
+```javascript
+var num = 8;
+
+if (num < 10) {
+  console.log("El número es menor a 10");
+} else {
+  console.log("El número es igual o mayor a 10");
+}
+```
+Más corto y si lo ejecutas debería funcionar igual.
+
+## _Condiciones anidadas_
+
+Ahora imagina que queremos modificar este programa para que en vez de imprimir "El número es igual o mayor a 10", imprima "El número es igual a 10" o "El número es mayor a 10" dependiendo si el número es igual 10 o mayor a 10 respectivamente.
+
+En JavaScript (y en la mayoría de lenguajes de programación) es posible anidar condicionales, así que una posible solución sería la siguiente:
+
+```javascript
+var num = 8;
+
+if (num < 10) {
+  console.log("El número es menor a 10");
+} else {
+  if (num > 10) {
+    console.log("El número es mayor a 10");  
+  } else {
+    console.log("El número es igual a 10");
+  }
+}
+```
+Prúebalo con un número menor a 10, otro mayor a 10 y con 10. Te debería aparecer "El número es menor a 10", "El número es mayor a 10" y "El número es igual a 10" respectivamente.
+
+## _De lo contrario, si (else if)_
+
+En general, es preferible no tener que anidar condicionales porque son difíciles de leer y entender. Otro atajo que nos ofrece JavaScript para los condicionales es el else if, que significa "De lo contrario, si ..." en Inglés. La sintaxis es la siguiente:
+
+```javascript
+if (<primera condición>) {
+  // código que se ejecuta si <primera condición> se cumple
+} else if (<segunda condición>) {
+  // código si <primera condición> NO se cumple, pero <segunda condición> se cumple
+} else if (<tercera condición>) {
+  // código si <primera condición> y <segunda condición> NO se cumplen, pero <tercera condición> sí se cumple
+} else {
+  // código si ninguna de las condiciones se cumple
+}
+```
+Puedes definir tantos _else if_ como desees. El _else _es opcional.
+
+Modifiquemos nuestro ejemplo anterior y en vez de utilizar condiciones anidadas, utilicemos _else if_:
+
+```javascript
+var num = 8;
+
+if (num < 10) {
+  console.log("El número es menor a 10");
+} else if (num > 10) {
+  console.log("El número es mayor a 10");  
+} else {
+  console.log("El número es igual a 10");
+}
+```
+Lo más importante de entender en este código es que el programa sólo va a entrar a una de estas ramas. Por ningún motivo va a entrar a dos de ellas. Si la condición del primer _if _se cumple, el programa ejecuta el código que esté en ese bloque y después salta hasta después del _else _para continuar con el resto del programa o terminar.
+
+Si la condición del primer _if _no se cumple, pero la del _else if_ sí se cumple, el programa ejecuta el código de ese bloque y salta hasta después del _else _para continuar con el resto del programa o terminar.
+
+## _Condiciones compuestas_
+
+Imagina que queremos escribir un programa que imprima "El número está entre 10 y 20" si el valor de una variable está efectivamente entre 10 y 20. ¿Cómo te imaginas que lo podríamos solucionar?
+
+Una opción es usar condiciones anidadas, de esta forma:
+
+```javascript
+var num = 15;
+
+if (num >= 10) {
+  if (num <= 20) {
+    console.log("El número está entre 10 y 20");
+  }
+}
+```
+Sin embargo, cómo decíamos antes, leer condiciones anidadas es difícil y, en lo posible, es mejor evitarlas. En cambio, podemos utilizar los operadores lógicos y (_&&_) y ó (_||_) para crear condiciones compuestas. El ejemplo anterior lo podemos mejorar con y:
+
+```javascript
+var num = 15;
+
+if (num >= 10 && num <= 20) {
+  console.log("El número está entre 10 y 20");
+}
+```
+Lo que estamos diciendo con este código es: si el número es mayor o igual a 10 y menor o igual 20 entonces imprima "El número está entre 10 y 20". Fíjate que a cada lado del _&&_ hay una expresión que evalúa a verdadero o falso: _num >= 10_ y _num <= 20_.
+
+Imagina ahora que necesitamos escribir un programa que imprima "Excelente elección" cuando el valor de una variable sea "rojo" o "negro" únicamente:
+
+```javascript
+var color = "negro";
+
+if (color === "rojo" || color === "negro") {
+  console.log("Excelente elección");
 }
 ```
 
@@ -453,6 +657,7 @@ Los condicionales son fundamentales en la programación ya que nos permiten toma
 
 En resumen, los condicionales en JavaScript nos permiten ejecutar diferentes bloques de código según ciertas condiciones, lo que facilita la toma de decisiones en nuestros programas.
 
+
 # ¿Qué es un operador ternario?
 
 Un operador ternario en JavaScript es un operador condicional que se utiliza para tomar decisiones basadas en una condición booleana. La sintaxis básica del operador ternario es la siguiente:
@@ -460,9 +665,6 @@ Un operador ternario en JavaScript es un operador condicional que se utiliza par
 ```javascript
 condicion ? expresionSiVerdadero : expresionSiFalso;
 ```
-
-## _Sintaxis_
-
 En esta sintaxis, la condición es evaluada primero. Si la condición es verdadera, se ejecuta la expresión después del signo de interrogación (?), si es falsa, se ejecuta la expresión después de los dos puntos (:).
 
 El operador ternario es muy útil para escribir de manera más concisa y clara ciertas comparaciones y asignaciones condicionales. Además, ayuda a mejorar la legibilidad del código al evitar la anidación excesiva de declaraciones condicionales.
@@ -477,6 +679,66 @@ console.log(mensaje);
 
 En el ejemplo anterior, el operador ternario se utiliza para asignar un mensaje basado en la edad de una persona.
 
+### Parametros
+_condicion_
+  Una expresion que se evalua como true o false.
+_expr1_, _expr2_
+  Expresion con valores de algun tiopo
+
+## _Descripcion_
+Si la _condicion_ es _true_, el operador retorna el valor de ka _expr1_; de lo contrario, devuelve el valor de _expr2_. por ejemplo, para mostrar un mensaje diferente en funcion de valor de la variable _isMember_, se puede usar esta declaracion:
+```javascript
+"La Cuota es de:  " + (isMember ? "$2.00" : "$10.00");
+```
+También puedes asignar variables dependiendo del resultado de la condición ternaria:
+```javascript
+var elvisLives = Math.PI > 4 ? "Sip" : "Nop";
+```
+También es posible realizar evaluaciones ternarias múltiples (Nota: El operador condicional es asociativo):
+```javascript
+var firstCheck = false,
+  secondCheck = false,
+  access = firstCheck
+    ? "Acceso Denegado"
+    : secondCheck
+      ? "Acceso Denegado"
+      : "Acceso Permitido";
+
+console.log(access); // muestra "Acceso Permitido"
+```
+También puede usar operaciones ternarias en espacio vacío con el propósito de realizar diferentes operaciones:
+```javascript
+var stop = false,
+  age = 16;
+
+age > 18 ? location.assign("continue.html") : (stop = true);
+```
+También puede realizar más de una operación por caso, separándolas con una coma:
+```javascript
+var stop = false,
+  age = 23;
+
+age > 18
+  ? (alert("OK, puedes continuar."), location.assign("continue.html"))
+  : ((stop = true), alert("Disculpa, eres menor de edad!"));
+```
+También puede realizar más de una operación durante la asignación de un valor. En este caso, el último valor separado por una coma del paréntesis será el valor asignado.
+```javascript
+var age = 16;
+
+var url =
+  age > 18
+    ? (alert("OK, puedes continuar."),
+      // alert devuelve "undefined", pero será ignorado porque
+      // no es el último valor separado por comas del paréntesis
+      "continue.html") // el valor a ser asignado si age > 18
+    : (alert("Eres menor de edad!"),
+      alert("Disculpa :-("),
+      // etc. etc.
+      "stop.html"); // el valor a ser asignado si !(age > 18)
+
+location.assign(url); // "stop.html"
+```
 ## _Buenas prácticas_
 
 Algunas buenas prácticas al utilizar el operador ternario incluyen ser conciso en su uso, evitar anidar múltiples ternarios para mantener la legibilidad del código y utilizarlo en situaciones donde sea más claro que una declaración condicional convencional.
@@ -550,7 +812,7 @@ Es importante tener en cuenta algunas buenas prácticas al declarar funciones en
 
 Las funciones en JavaScript se utilizan para modularizar el código, reutilizar piezas de lógica que se repiten en diferentes partes de la aplicación, y mejorar la legibilidad y mantenibilidad del código. Además, las funciones permiten encapsular comportamientos y datos, lo que contribuye a una mejor organización del código.
 
-En resumen, la declaración de funciones en JavaScript es una parte fundamental de la programación en este lenguaje, y su correcto uso puede hacer que el código sea más claro, eficiente y fácil de mantener.
+La declaración de funciones en JavaScript es una parte fundamental de la programación en este lenguaje, y su correcto uso puede hacer que el código sea más claro, eficiente y fácil de mantener.
 
 ## _Diferencias_
 * Una declaración de función se declara con la palabra clave function, mientras que una expresión de función se asigna a una variable.
@@ -561,6 +823,67 @@ En resumen, la declaración de funciones en JavaScript es una parte fundamental 
 # ¿Qué es la palabra clave "this" en JS?
 
 La palabra clave "this" en JavaScript hace referencia al objeto que está siendo ejecutado en ese momento. En otras palabras, "this" representa el contexto en el que se está ejecutando el código en ese momento.
+
+En JavaScript, la palabra clave this siempre se refiere a un objeto. Lo que pasa es que el objeto al que se refiere variará dependiendo de cómo y dónde se llame this.
+
+Hay algunas formas diferentes de usar la palabra clave this, así que veamos los casos más comunes y cómo se comporta en cada uno de ellos. Un comentario importante es que _this_ no es una variable, es una palabra clave, por lo que su valor no se puede cambiar ni reasignar.
+
+## _Cómo llamar a this por sí mismo_
+
+Si llamamos a _this_ por sí mismo, es decir, no dentro de una función, objeto o lo que sea, se referirá al objeto de ventana global.
+
+Si lo imprimes como _console.log('this alone', this);_ obtendrás esto en tu consola: _[object Window]._
+
+O esto si lo expandes:
+
+![this](https://www.freecodecamp.org/news/content/images/2023/01/image-367.png)
+
+Expanded result of calling _this_ by itself
+
+## _Cómo llamar a `this` en un método de objeto_
+Pero si llamamos a _thisd_ dentro de un método de objeto, como en el siguiente ejemplo:
+```javascript
+const person = {
+    firstName: "John",
+    lastName : "Doe",
+    id       : 5566,
+    getThis : function() {
+      return this;
+    }
+};
+
+console.log('this in object method', person.getThis());
+```
+Veremos que _this_ ya no se refiere al objeto en sí:
+
+![Result of calling this within an object method](https://www.freecodecamp.org/news/content/images/2023/01/image-368.png)
+
+Result of calling _this_ within an object method
+
+Y con esto, podemos usar _this_ para acceder a otras propiedades y métodos desde el mismo objeto:
+```javascript
+const person = {
+    firstName: "John",
+    lastName : "Doe",
+    id       : 5566,
+    getFullName : function() {
+      return this.name + ' ' + this.lastName;
+    }
+};
+
+console.log('this in object method', person.getFullName());
+```
+## _Cómo llamar a this en una función_
+
+Sí llamamos a thisdentro de una función como en el siguiente ejemplo:
+```javascript
+function test() {
+    console.log('this in a function', this);
+}
+
+test()
+```
+_this_ ahora se referirá nuevamente al objeto de la ventana general, y obtendremos esto en nuestra consola: _[object Window]_.
 
 ## _Sintaxis_
 La palabra clave "this" se escribe simplemente como "this" en JavaScript.
